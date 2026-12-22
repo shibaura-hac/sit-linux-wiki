@@ -1,6 +1,6 @@
 # おすすめのLinuxディストロ
 
-Debian, Redhat系に向けて、学校から公式にGlobalProtectのインストーラーが配布されているので、openconnectの設定が面倒であれば、これらを使うことを推奨する。
+Debian, Redhat系に向けて、学校から公式にGlobalProtectのインストーラーが[配布されている](https://surl.jp/GlobalProtectLinux)ので、openconnectの設定が面倒であれば、これらを使うことを推奨する。
 
 ## Debian系 (Ubuntuを除く)
 
